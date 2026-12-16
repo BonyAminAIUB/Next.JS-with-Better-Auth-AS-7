@@ -5,7 +5,7 @@
 **BazarDor (বাজার দর)** is a modern, Bengali-first web application designed to help users explore essential products and understand everyday market prices. It provides an organized platform for browsing products, comparing prices across markets, and making informed shopping decisions.
 
 <p align="center">
-  <a href="https://next-js-with-better-auth-as-7.vercel.app/">
+  <a href="https://next-js-with-better-auth-as-7-hsuy.vercel.app">
     <strong>🌐 Visit Live Website</strong>
   </a>
 </p>
@@ -14,7 +14,7 @@
 
 ## 🌐 Live Demo
 
-**Live Website:** https://next-js-with-better-auth-as-7.vercel.app/
+**Live Website:** https://next-js-with-better-auth-as-7-hsuy.vercel.app
 
 Explore BazarDor to discover essential products, view market price information, and experience a user-friendly Bengali interface.
 
